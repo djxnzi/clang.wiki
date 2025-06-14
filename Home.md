@@ -25,3 +25,4 @@ Please view the [installation guide](https://github.com/maidnaut/clang/wiki/Inst
 - [Logging](https://github.com/maidnaut/clang/wiki/Logging)
 - [Starboard](https://github.com/maidnaut/clang/wiki/Starboard)
 - [Markov Chain](https://github.com/maidnaut/clang/wiki/Markov-Chain)
+- [User Notes](https://github.com/maidnaut/clang/wiki/User-Notes)
