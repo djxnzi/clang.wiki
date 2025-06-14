@@ -22,4 +22,5 @@ Please view the [installation guide](https://github.com/maidnaut/clang/wiki/Inst
 ### Documentation
 - [Logging](https://github.com/maidnaut/clang/wiki/Logging)
 - [Moderation Suite & Jail Subsystem](https://github.com/maidnaut/clang/wiki/Moderation-Suite)
+- [Starboard](https://github.com/maidnaut/clang/wiki/Starboard)
 - [Ticket System](https://github.com/maidnaut/clang/wiki/Ticket-System)
