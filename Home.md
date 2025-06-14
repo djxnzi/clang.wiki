@@ -16,3 +16,8 @@ These are only the default usages, you're free to edit Clang's source to fit you
 <br>
 
 Please view the [installation guide](https://github.com/maidnaut/clang/wiki/Installation-Guide) for help with setup.
+
+<br>
+
+### Documentation
+- [Moderation Suite & Jail Subsystem](https://github.com/maidnaut/clang/wiki/Moderation-Suite)
