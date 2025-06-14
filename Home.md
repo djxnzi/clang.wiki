@@ -1,0 +1,18 @@
+<div align="center">
+<img src="https://github.com/maidnaut/clang/blob/main/Clang.png" width=200px>
+<h1>CLANG</h1>
+</div>
+
+Clang is an all-in-one self hosted discord bot witten with pycord, inspired by Valkyrja. Handles moderation, tickets, logging, notes, and fun commands.
+
+<br>
+
+**IMPORTANT**: All commands with arguments including a : indicate an OR value. Arguments with square brackets [] indicate an OPTIONAL value.
+
+<BR>
+
+These are only the default usages, you're free to edit Clang's source to fit your usecase.
+
+<br>
+
+Please view the [installation guide](#installation-guide) for help with setup.
