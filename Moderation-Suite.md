@@ -1,5 +1,7 @@
 # Moderation Suite
 
+Plugins: [/plugins/moderation.py](https://github.com/maidnaut/clang/blob/main/plugins/moderation.py) & [/plugins/jail.py](https://github.com/maidnaut/clang/blob/main/plugins/jail.py)
+
 If logging is enabled, !ban and !warn will be posted to the mod-log channel you set with the !set* commands.
 
 - [Config](#config)
