@@ -15,4 +15,4 @@ These are only the default usages, you're free to edit Clang's source to fit you
 
 <br>
 
-Please view the [installation guide](#installation-guide) for help with setup.
+Please view the [installation guide](https://github.com/maidnaut/clang/wiki/Installation-Guide) for help with setup.
