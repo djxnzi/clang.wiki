@@ -27,3 +27,4 @@ Please view the [installation guide](https://github.com/maidnaut/clang/wiki/Inst
 - [Markov Chain](https://github.com/maidnaut/clang/wiki/Markov-Chain)
 - [User Notes](https://github.com/maidnaut/clang/wiki/User-Notes)
 - [Cookies and Gambling](https://github.com/maidnaut/clang/wiki/Cookies-and-Gambling)
+- [Fun commands, wiki & utilities](https://github.com/maidnaut/clang/wiki/Fun-commands,-wiki-&-utilities)
