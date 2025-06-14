@@ -26,3 +26,4 @@ Please view the [installation guide](https://github.com/maidnaut/clang/wiki/Inst
 - [Starboard](https://github.com/maidnaut/clang/wiki/Starboard)
 - [Markov Chain](https://github.com/maidnaut/clang/wiki/Markov-Chain)
 - [User Notes](https://github.com/maidnaut/clang/wiki/User-Notes)
+- [Cookies and Gambling](https://github.com/maidnaut/clang/wiki/Cookies-and-Gambling)
