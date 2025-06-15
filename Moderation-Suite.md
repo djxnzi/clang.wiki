@@ -50,9 +50,9 @@ The warning system is meant as a general note taking and verbose warning system 
 
 | Command | Arguments | Permissions | Description |
 | --- | --- | --- | --- |
-| !ban | user:id, time, reason | Admin | Bans a user from the server in or out of the server (dependent on id). A ban reason is mandatory, and if no time is provided, ie !ban clang ban reason, it will default to permanent. A !ban will automatically add to the users warn history. |
-| !purgeban | user:id, [reason] | Admin | Reason is optional. Runs discord's built in message deletion ban and deletes up to 7 days of messages. |
-| !unban | user:id, reason | Admin | Unbans the user from the server. Does not dm or alert them in any way. |
+| !ban | user:id, time, reason | Mod, Admin | Bans a user from the server in or out of the server (dependent on id). A ban reason is mandatory, and if no time is provided, ie !ban clang ban reason, it will default to permanent. A !ban will automatically add to the users warn history. |
+| !purgeban | user:id, [reason] | Mod, Admin | Reason is optional. Runs discord's built in message deletion ban and deletes up to 7 days of messages. |
+| !unban | user:id, reason | Mod, Admin | Unbans the user from the server. Does not dm or alert them in any way. |
 
 <br>
 
