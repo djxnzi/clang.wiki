@@ -8,4 +8,8 @@ The Markov Chain is always active by default, and currently the only way to disa
 
 To make sure Clang doesn't read from private categories and channels, make sure you set up your configs properly in [the moderation suite](https://github.com/maidnaut/clang/wiki/Moderation-Suite). Make sure you set mod_category to make it ignore private convos with staff.
 
-To get a random response, @ ping the bot directly.
+To get a random response, @ ping the bot directly. Everyone is opt in by default, use !markof off to opt out.
+
+| Command | Arguments | Permissions | Description |
+| --- | --- | --- | --- |
+| !markov | on:off | Everyone | Opts you in or out of markov chain logging. |
