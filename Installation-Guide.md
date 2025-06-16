@@ -8,15 +8,24 @@
 <hr>
 <br>
 
-
 ### Package building Clang
 1) Git clone the pkgbuild version (made by Jorgen) `https://github.com/Jorgen10/clang-pkgbuild.git`
 2) cd into Clang's directory: `cd clang-pkgbuild`
 3) Run makepkg: `makepkg -si`
-4) Modify `/opt/python-clang/.env` to add your bot token as `BOT_TOKEN=(token)` (without parentheses)
+4) Modify the `.env` file with `BOT_TOKEN=<token>` (where `<token>` is your bot token). The file is located in one of the following places depending on how you plan to run Clang:
+    - Systemd service: `/var/lib/python-clang/.env`
+    - Manually:
+        - If `$XDG_DATA_HOME` is set, `$XDG_DATA_HOME/python-clang/.env`
+        - Otherwise `~/.local/share/python-clang/.env`
+        - If you are unhappy with said locations, make a folder and running clang with `DATA_DIR=<path> python-clang`
 5) Run Clang:
     - To run it as a systemd service, use `sudo systemctl enable --now python-clang`
-    - Alternatively, you can manually run `cd /opt/python-clang && sudo -u python-clang ./venv/bin/python ./clang.py`
+    - Alternatively, you can manually run Clang with a couple of options:
+        - Running `python-clang` (look at the config location above for configuring the `.env` file)
+        - Running `DATA_DIR=<path> python-clang`. This allows you to store the data files wherever you want.
+            - The first run will likely crash. Add your bot token to the `.env` file located in the folder `DATA_DIR` points to, then rerun it.
+
+OR:
 
 ### Manual install
 1) Create a venv in Clang's directory: `python3 -m venv ~/path_to_clang/.venv`
